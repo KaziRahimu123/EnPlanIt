@@ -28,7 +28,7 @@ EnPlanIt is a unified aerospace mission intelligence and scenario simulation pla
 
 ## The problem
 
-Early-phase spaceflight formulation (NASA Pre-Phase A requires 12 to 18 months and consumes up to 40% of engineers' time for simply extracting and cross-checking parameters across 300+ pages of disjointed PDFs, telemetry briefs, and subsystem proposals. When flight parameters change, such as a 180-day mission extension, systems engineers spend weeks manually recalculating cascading effects across power, thermal, life support, and comms in disconnected spreadsheets. This manual lag delays and leaves cascading subsystem vulnerabilities undetected. 
+Early-phase spaceflight formulation (NASA Pre-Phase A) requires 12 to 18 months and consumes up to 40% of engineers' time for simply extracting and cross-checking parameters across 300+ pages of disjointed PDFs, telemetry briefs, and subsystem proposals. When flight parameters change, such as a 180-day mission extension, systems engineers spend weeks manually recalculating cascading effects across power, thermal, life support, and comms in disconnected spreadsheets. This manual lag delays decisions and leaves cascading subsystem vulnerabilities undetected. 
 
 ---
 
